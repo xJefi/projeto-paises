@@ -1,0 +1,55 @@
+.card {
+    background-color: rgb(29, 32, 32);
+    padding: 10px;
+    margin: 10px;
+    display: inline-block;
+}
+
+.card p {
+    text-decoration: none;
+    color: white;
+}
+
+.card img {
+    width: 250px;
+}
+
+.back-link {
+    text-align: left;
+    font-size: 25px;
+    padding: 10px;
+}
+
+.card-detalhes {
+    align-content: left;
+    background-color: rgb(26, 29, 29);
+    padding: 20px;
+    display: grid;
+}
+
+.card-detalhes p {
+    color: white;
+}
+
+.card-detalhes img {
+    width: 400px;
+}
+
+.form {
+    padding: 20px;
+}
+
+.form input {
+    width: 400px;
+    height: 30px;
+    background-color: white;
+    color: black;
+}
+
+.form button {
+    color: black;
+    background-color: white;
+    margin-left: 15px;
+    border-radius: 10px;
+    border: 2px solid black;
+}
