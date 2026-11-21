@@ -33,13 +33,13 @@ Aplicação web desenvolvida em React que permite buscar, listar e visualizar de
 Clone o repositório:
 
 ```bash
-git clone https://github.com/seu-usuario/seu-repositorio.git
+git clone https://github.com/xJefi/projeto-paises.git
 ```
 
 Acesse a pasta:
 
 ```bash
-cd seu-repositorio
+cd projeto-paises
 ```
 
 Instale as dependências:
