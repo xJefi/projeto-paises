@@ -10,15 +10,21 @@ function Home() {
   const fetchPaises = async (name = "") => {
     try {
       const URL = name
-        ? `https://restcountries.com/v3.1/name/${name}`
-        : "https://restcountries.com/v3.1/all?fields=name,region,flags,cca3";
+        ? `https://countries.dev/name/${encodeURIComponent(name)}`
+        : "https://countries.dev/countries";
 
       const response = await axios.get(URL);
       setPaises(response.data);
     } catch (error) {
       console.error("Erro ao carregar países:", error);
-      setError("Erro ao carregar países.");
-      setPaises([]);
+
+      if (error.response?.status === 404) {
+        setPaises([]);
+        setError(null);
+      } else {
+        setError("Erro ao carregar países.");
+        setPaises([]);
+      }
     } finally {
       setLoading(false); // Atualiza o estado de carregamento para false
     }
@@ -47,13 +53,18 @@ function Home() {
       <h1>Consulta de países</h1>
 
       <form onSubmit={handleSubmit} className="form">
-        <input type="text" value={search} onChange={handleChange} placeholder="Buscar por nome..." />
+        <input
+          type="text"
+          value={search}
+          onChange={handleChange}
+          placeholder="Buscar por nome..."
+        />
         <button type="submit">Buscar País</button>
       </form>
 
       <div>
         {paises.map((pais) => (
-          <CountryCard key={pais.cca3} pais={pais} />
+          <CountryCard key={pais.alpha3Code} pais={pais} />
         ))}
       </div>
     </>

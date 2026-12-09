@@ -26,7 +26,7 @@ Aplicação web desenvolvida em React que permite buscar, listar e visualizar de
 
 ## 🌐 API utilizada
 
-* https://restcountries.com/
+* https://countries.dev/
 
 ## 📦 Instalação e execução
 
@@ -79,7 +79,7 @@ src/
 ## 🔄 Rotas da aplicação
 
 * `/` → Página inicial com listagem e busca de países
-* `/pais/:cca3` → Página de detalhes do país
+* `/pais/:alpha3Code` → Página de detalhes do país
 
 ## 📸 Funcionalidades principais
 

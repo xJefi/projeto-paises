@@ -4,9 +4,9 @@ function CountryCard({ pais }) {
   return (
     <>
       <div className="card">
-        <Link to={`/pais/${pais.cca3}`}>
-          <img src={pais.flags.png} alt={pais.name.common} width={150} />
-          <p>{pais.name.official}</p>
+        <Link to={`/pais/${pais.alpha3Code}`}>
+          <img src={pais.flags.png} alt={pais.name} width={150} />
+          <p>{pais.name}</p>
           <p>{pais.region}</p>
         </Link>
       </div>

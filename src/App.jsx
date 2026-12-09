@@ -9,7 +9,7 @@ function App() {
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<Home />} />
-        <Route path="/pais/:cca3" element={<Detalhes />} />
+        <Route path="/pais/:alpha3Code" element={<Detalhes />} />
       </Routes>
     </BrowserRouter>
       
